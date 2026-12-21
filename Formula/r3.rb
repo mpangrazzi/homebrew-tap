@@ -1,7 +1,6 @@
 class R3 < Formula
   desc "Review GitHub pull requests by intent in your terminal"
   homepage "https://github.com/mpangrazzi/r3"
-  version "0.10.0"
   license "MIT"
 
   depends_on "gh"
