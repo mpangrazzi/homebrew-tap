@@ -7,23 +7,23 @@ class R3 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mpangrazzi/r3/releases/download/v0.17.0/r3_darwin_arm64.tar.gz"
-      sha256 "69033d1b79b899e996e8c6d10d4615950fba89c9496b722b732ab2e0966b006d"
+      url "https://github.com/mpangrazzi/r3/releases/download/v0.18.0/r3_darwin_arm64.tar.gz"
+      sha256 "f4c6a88a5f7a8b8e9c6eac58ed4720d0639d231666de77c9154c743a8084784d"
     end
     on_intel do
-      url "https://github.com/mpangrazzi/r3/releases/download/v0.17.0/r3_darwin_amd64.tar.gz"
-      sha256 "1d0d6abc039d2be10512621a47a7f9f2e167b3158442eb877e8ac441031e9f0d"
+      url "https://github.com/mpangrazzi/r3/releases/download/v0.18.0/r3_darwin_amd64.tar.gz"
+      sha256 "6a2ae2d9b4a67701b1d0540d10c163a052d7a4b53347964226edced59cd4b633"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpangrazzi/r3/releases/download/v0.17.0/r3_linux_arm64.tar.gz"
-      sha256 "0a09b9e6a24a6525d99b8f8cb919d08570798719e45d76580836ee435cf218ff"
+      url "https://github.com/mpangrazzi/r3/releases/download/v0.18.0/r3_linux_arm64.tar.gz"
+      sha256 "13ef16c419c8b8922c39a62a011af4b26f310b410dc25766d3a9e353b9dd74f2"
     end
     on_intel do
-      url "https://github.com/mpangrazzi/r3/releases/download/v0.17.0/r3_linux_amd64.tar.gz"
-      sha256 "4022bc9868ddea7b55666d348a3948218d9c677a9f8bd04eb88086a673e7ac90"
+      url "https://github.com/mpangrazzi/r3/releases/download/v0.18.0/r3_linux_amd64.tar.gz"
+      sha256 "a38ad19383cbdcb9c095834539ec9b8328639b6481d180a86b46b4aa4c0cad23"
     end
   end
 
